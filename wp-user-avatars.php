@@ -12,7 +12,7 @@
  * Domain Path:       /wp-user-avatars/assets/languages
  * Requires at least: 6.4
  * Requires PHP:      7.4
- * Version:           2.2.0
+ * Version:           2.2.1
  */
 
 // Exit if accessed directly

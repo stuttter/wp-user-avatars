@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.1
+
+- Preserve local avatar precedence when wpDiscuz filters avatars.
+- Declare compatibility with WordPress 7.2.
+
 ## 2.2.0
 
 - Add a site-specific custom default avatar from the Media Library.

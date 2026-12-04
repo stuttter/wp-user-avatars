@@ -10,7 +10,7 @@ Tags:              user, profile, avatar, media, local
 Requires PHP:      7.4
 Requires at least: 6.4
 Tested up to:      7.2
-Stable tag:        2.2.0
+Stable tag:        2.2.1
 
 Allow registered users to upload and select their own avatars.
 
@@ -127,6 +127,10 @@ For a directly uploaded avatar or a locally stored Media Library attachment, a d
 * Development: https://github.com/stuttter/wp-user-avatars/discussions
 
 == Changelog ==
+
+= 2.2.1 =
+* Preserve local avatar precedence when wpDiscuz filters avatars.
+* Declare compatibility with WordPress 7.2.
 
 = 2.2.0 =
 * Add a site-specific custom default avatar from the Media Library.
