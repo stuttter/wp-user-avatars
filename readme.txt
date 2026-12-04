@@ -9,7 +9,7 @@ Contributors:      johnjamesjacoby
 Tags:              user, profile, avatar, media, local
 Requires PHP:      7.4
 Requires at least: 6.4
-Tested up to:      7.1
+Tested up to:      7.2
 Stable tag:        2.2.0
 
 Allow registered users to upload and select their own avatars.
